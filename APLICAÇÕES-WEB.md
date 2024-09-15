@@ -33,10 +33,12 @@ O REST ainda determina o padrão de resposta para as requisições. As respostas
 **4.2 MICROSSERVIÇOS**
 
 Dias explica que os microsserviços são uma arquitetura de desenvolvimento de software onde a aplicação não é construída sendo um único programa, mas com vários, onde cada um será responsável por uma função da aplicação. Nesse conceito, cada pequeno software é chamado de serviço.
+
 Segundo a AWS, a opção por esta arquitetura trás diversos benefícios:
 Escalabilidade flexível: Com os microsserviços, é possível escalar cada um de forma independente. Assim, a infraestrutura fica dimensionada corretamente conforme as necessidades da aplicação;
 Resiliência: As aplicações com arquiteturas em microsserviços suportam melhor as falhas, pois problemas em um serviço afetam somente aquele e as demais aplicações continuam a operar normalmente;
 Liberdade tecnológica: Cada microsserviço pode ser escrito em linguagens diferentes, bem como utilizar outras tecnologias, o que permite para as equipes optarem por essas ferramentas mais adequadas às suas necessidades;
+
 Os itens citados acima são os principais benefícios, mas conforme Scatolin (2019, p 88), a tecnologia proporciona muitos outros, como códigos menos complexos, ciclos de operação otimizados, melhoria no processo de testes, etc.
 
 **5 MOBILE**
